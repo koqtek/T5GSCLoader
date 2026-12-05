@@ -16,6 +16,7 @@ void launcher()
     sys_prx_id_t ids[pInfo.max];
     pInfo.idlist = ids;
     pInfo.size = sizeof(pInfo);
+    pInfo.count = 0;
 
     while (pInfo.count < 18)
     {
