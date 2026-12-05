@@ -42,6 +42,9 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           make release
           ls -la bin/release
+          cd hello
+          make
+          ls -la
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
@@ -51,3 +54,4 @@ jobs:
           files: |
             bin/release/*.sprx
             bin/release/*.prx
+            hello/*.sprx
